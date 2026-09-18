@@ -6,6 +6,9 @@ warehouse graph where a periodic storage rule `F` and a routing
 controller `pi` (centralised, section-based, or decentralised-learned)
 act on the same graph and the same observed traffic state.
 
+**Thesis document (read-only, live compiled PDF via Overleaf):**
+https://overleaf.trit.au.dk/read/gjzcpzsxbnpr#67ffc6
+
 This wiki is a companion to the repo's own `README.md`/`docs/` — those
 stay the source of truth for anything code-level; this is for the
 higher-level picture and history.
